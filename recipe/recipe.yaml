@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.21.1"
+  version: "0.22.0"
 
 package:
   name: anemoi-models
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/anemoi-models/anemoi_models-${{ version }}.tar.gz
-  sha256: 52682be44b178312f12d23ba24fa1c39a857c8837e32674ce4eebabe154b2270
+  sha256: f68283f4c59f839b3e1cc58ee4c9ff66ba0b85e61d97acf0e9cc33975e019051
 
 build:
   number: 0
