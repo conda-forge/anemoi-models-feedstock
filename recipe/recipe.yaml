@@ -12,7 +12,7 @@ source:
   sha256: f68283f4c59f839b3e1cc58ee4c9ff66ba0b85e61d97acf0e9cc33975e019051
 
 build:
-  number: 0
+  number: 1
   script: ${{ PYTHON }} -m pip install . -vv
   python:
     entry_points:
@@ -27,7 +27,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - anemoi-graphs >=0.9.4
+    - anemoi-graphs >=0.9.10
     - anemoi-utils >=0.1.9
     - einops >=0.6.1
     - hydra-core >=1.3
